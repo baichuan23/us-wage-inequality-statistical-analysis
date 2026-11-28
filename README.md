@@ -12,7 +12,7 @@ The analysis uses **1,270,438 observations** from wage earners aged 25–64 and 
 
 The primary objective is to estimate educational wage differences while accounting for demographic, occupational, and geographic characteristics.
 
-**[Read the Full Research Report](reports/report.pdf)**
+**[Read the Full Research Report](reports/Statistical_Inference_Wage_Inequality.pdf)**
 
 ## Research Methodology
 
