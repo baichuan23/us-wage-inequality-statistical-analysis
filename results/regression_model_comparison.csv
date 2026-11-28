@@ -1,0 +1,6 @@
+Model,Controls,Parameters,Observations,Weighted R-squared,R-squared Change (pp)
+Model 2,Education,6,1270438,0.11305662003582906,
+Model 3,Education + Age,8,1270438,0.13265982723445502,1.960320719862596
+Model 4,Education + Age + Sex,9,1270438,0.17012050998640982,3.74606827519548
+Model 5,Education + Age + Sex + Occupation,31,1270438,0.2542873819735715,8.416687198716167
+Model 6,Education + Age + Sex + Occupation + State,81,1270438,0.2593339320228498,0.5046550049278342

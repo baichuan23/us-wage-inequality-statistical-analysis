@@ -1,0 +1,81 @@
+Variable,Weighted VIF,Variable Group
+AGE_C,1.0630770314950464,Age / Sex
+AGE_C_SQ,1.05527059696109,Age / Sex
+FEMALE,1.2643606221725494,Age / Sex
+Education: Associate's Degree,1.35610428600894,Education
+Education: Bachelor's Degree,1.9912435959742985,Education
+Education: Graduate / Professional Degree,1.9750113927242257,Education
+Education: Less than High School,1.2730974360695366,Education
+"Education: Some College, No Degree",1.5323010027973119,Education
+Occupation: Architecture and Engineering,1.282277854742844,Occupation
+"Occupation: Arts, Entertainment and Media",1.1858093663233953,Occupation
+Occupation: Business and Finance,1.6127841464375379,Occupation
+Occupation: Cleaning and Grounds Maintenance,1.3018828594943148,Occupation
+Occupation: Community and Social Services,1.1995183538712977,Occupation
+Occupation: Computer and Mathematics,1.4749249117069552,Occupation
+Occupation: Construction and Extraction,1.5314378053861994,Occupation
+Occupation: Education and Library,1.6582482852500646,Occupation
+"Occupation: Farming, Fishing and Forestry",1.0718375311283885,Occupation
+Occupation: Food Preparation and Serving,1.3499070211225623,Occupation
+Occupation: Healthcare Practitioners,1.6580593191496054,Occupation
+Occupation: Healthcare Support,1.2787519491814545,Occupation
+Occupation: Installation and Repair,1.3346714825729014,Occupation
+Occupation: Legal,1.1409966231840798,Occupation
+Occupation: Management,2.0663604446824824,Occupation
+Occupation: Military,1.0379204734686542,Occupation
+Occupation: Personal Care and Services,1.1493817737622298,Occupation
+Occupation: Production,1.5184790615472117,Occupation
+Occupation: Protective Services,1.2162801619548518,Occupation
+Occupation: Sales,1.6373787333552319,Occupation
+Occupation: Sciences,1.1456302982825075,Occupation
+Occupation: Transportation,1.7054783875211348,Occupation
+State: 02,1.1572567008346308,State
+State: 04,2.478588955562818,State
+State: 05,1.5751247192895632,State
+State: 06,8.30996891388063,State
+State: 08,2.354628727402249,State
+State: 09,1.7844004639838122,State
+State: 10,1.2162458785412584,State
+State: 11,1.1852459699671343,State
+State: 12,5.417939249448298,State
+State: 13,3.27247179017474,State
+State: 15,1.3005897856823319,State
+State: 16,1.3938042587815944,State
+State: 17,3.6470528278480088,State
+State: 18,2.406854439393888,State
+State: 19,1.6695852091019465,State
+State: 20,1.6141317893254976,State
+State: 21,1.8864515421016452,State
+State: 22,1.8602959090214064,State
+State: 23,1.285527654099272,State
+State: 24,2.372246522435638,State
+State: 25,2.569449220510093,State
+State: 26,2.996509320176837,State
+State: 27,2.257559773459426,State
+State: 28,1.547762204984813,State
+State: 29,2.253361118257229,State
+State: 30,1.2275090374414455,State
+State: 31,1.4162719864319688,State
+State: 32,1.697121759602585,State
+State: 33,1.3130446700235012,State
+State: 34,3.026992340974602,State
+State: 35,1.3956236678306282,State
+State: 36,4.9379941196989705,State
+State: 37,3.222051670900366,State
+State: 38,1.1652221688983864,State
+State: 39,3.3871890783936105,State
+State: 40,1.7859844496473067,State
+State: 41,1.907861693963002,State
+State: 42,3.622549491209908,State
+State: 44,1.2394773074621708,State
+State: 45,2.0828594433057557,State
+State: 46,1.1895653637065453,State
+State: 47,2.437064999888606,State
+State: 48,6.8825516998547345,State
+State: 49,1.7178917250942987,State
+State: 50,1.1391279141270894,State
+State: 51,2.864976673395947,State
+State: 53,2.723242511633737,State
+State: 54,1.3307872322358003,State
+State: 55,2.257740768116586,State
+State: 56,1.1236347528432002,State

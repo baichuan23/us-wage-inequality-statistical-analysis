@@ -1,0 +1,28 @@
+
+# Large ACS datasets
+data
+
+# Jupyter temporary files
+.ipynb_checkpoints
+.ipynb_checkpoints
+
+# Python cache
+__pycache__
+.pyc
+
+# Virtual environments
+.venv
+venv
+
+# Environment variables and secrets
+.env
+.env.
+
+# Local Word editing files
+~$
+reports.docx
+
+# Temporary files
+.log
+.DS_Store
+Thumbs.db
